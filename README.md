@@ -23,7 +23,7 @@ When I'm not shipping code, I'm usually deep into a game, dissecting UI/graphics
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Rekonekt-Frontend">REKÒ</a></h3>
+      <h3><a href="https://github.com/NemoCode-3011/Rekonekt-Frontend">REKÒ</a></h3>
       <p>An interactive digital museum exploring Nigerian history and culture—built with 3D artifacts, motion, and connected storytelling.</p>
       <p>
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="24" height="24" alt="React" />
@@ -33,11 +33,12 @@ When I'm not shipping code, I'm usually deep into a game, dissecting UI/graphics
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="24" height="24" alt="Node.js" />
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="24" height="24" alt="PostgreSQL" />
       </p>
-      <a href="https://github.com/Rekonekt-Frontend">Frontend</a> · 
-      <a href="https://github.com/Rekonekt-Backend">Backend</a>
+      <a href="https://github.com/NemoCode-3011/Rekonekt-Frontend">Frontend</a> · 
+      <a href="https://github.com/NemoCode-3011/Rekonekt-Backend">Backend</a>
+      <a href="https://reko-tan.vercel.app/">Live Demo</a>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/BlackVault-v1">BlackVault</a></h3>
+      <h3><a href="https://github.com/NemoCode-3011/BlackVault-v1">BlackVault</a></h3>
       <p>A security-themed alternate reality game (ARG) web experience with staged progression, mini-games, sound design, and auth.</p>
       <p>
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="24" height="24" alt="React" />
@@ -46,13 +47,13 @@ When I'm not shipping code, I'm usually deep into a game, dissecting UI/graphics
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" width="24" height="24" alt="Supabase" />
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg" width="24" height="24" alt="Vite" />
       </p>
-      <a href="https://github.com/BlackVault-v1">Repository</a> · 
-      <a href="https://vercel.app">Play / Live Demo</a>
+      <a href="https://github.com/NemoCode-3011/BlackVault-v1">Repository</a> · 
+      <a href="https://black-vault-arg.vercel.app/">Play / Live Demo</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/thedystopianarchitect">The Dystopian Architect</a></h3>
+      <h3><a href="https://github.com/NemoCode-3011/thedystopianarchitect">The Dystopian Architect</a></h3>
       <p>A custom full-stack publishing platform and personal corner of the internet built for clean, distraction-free reading.</p>
       <p>
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="24" height="24" alt="React" />
@@ -61,11 +62,12 @@ When I'm not shipping code, I'm usually deep into a game, dissecting UI/graphics
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="24" height="24" alt="PostgreSQL" />
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" width="24" height="24" alt="Redis" />
       </p>
-      <a href="https://github.com/thedystopianarchitect">Frontend</a> · 
-      <a href="https://github.com/TDA-BACKEND">Backend</a>
+      <a href="https://github.com/NemoCode-3011/thedystopianarchitect">Frontend</a> · 
+      <a href="https://github.com/NemoCode-3011/TDA-BACKEND">Backend</a>
+      <a href="https://thedystopianarchitect.vercel.app/">Live Demo</a>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/arcadia-homes">Arcadia Homes</a></h3>
+      <h3><a href="https://github.com/NemoCode-3011/arcadia-homes">Arcadia Homes</a></h3>
       <p>A sleek property discovery interface paired with a role-based admin dashboard.</p>
       <p>
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="24" height="24" alt="React" />
@@ -73,8 +75,8 @@ When I'm not shipping code, I'm usually deep into a game, dissecting UI/graphics
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="24" height="24" alt="Tailwind CSS" />
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg" width="24" height="24" alt="Vite" />
       </p>
-      <a href="https://github.com/arcadia-homes">Repository</a> · 
-      <a href="https://vercel.app">Live Demo</a>
+      <a href="https://github.com/NemoCode-3011/arcadia-homes">Repository</a> · 
+      <a href="https://arcadia-homes-wvni.vercel.app/">Live Demo</a>
     </td>
   </tr>
 </table>
