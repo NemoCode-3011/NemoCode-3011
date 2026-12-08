@@ -1,123 +1,51 @@
-# Temíládé
+# Temilade Adeniyi
 
-<div align="center">
-  <img src="./portfolio-banner.svg" alt="Temíládé Banner" width="100%" />
-</div>
+Full-Stack Developer · Nigeria
 
-<p align="center">
-  <a href="https://adeniyitemilade-nine.vercel.app/">Portfolio</a> ·
-  <a href="www.linkedin.com/in/temilade-adeniyi-vivian">LinkedIn</a> ·
-  <a href="https://github.com/NemoCode-3011">GitHub</a>
-</p>
+[Portfolio](https://adeniyitemilade-nine.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/temilade-adeniyi-vivian)
 
-<br/>
+I design and build web applications end to end: the interface people use, the API behind it and the database underneath. I studied Sociology before I started writing code, and it still shapes how I work. I start with the people using a product and how they move through it, then design the data and the code around that.
 
-I like building interactive things on the web—the kind with good motion, sharp graphics, and actual atmosphere. I studied Sociology before I wrote code, which mostly means I think a lot about how people explore, play, and interact with digital spaces before I start wiring up databases.
-
-When I'm not shipping code, I'm usually deep into a game, dissecting UI/graphics, or testing weird ideas just to see if they work.
+Lately I'm most interested in developer tooling: software that helps developers understand and improve the code they already have.
 
 ---
 
-## 🎮 Selected Quests (Projects)
+## Featured work
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/NemoCode-3011/Rekonekt-Frontend">REKÒ</a></h3>
-      <p>An interactive digital museum exploring Nigerian history and culture—built with 3D artifacts, motion, and connected storytelling.</p>
-      <p>
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="24" height="24" alt="React" />
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="24" height="24" alt="TypeScript" />
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/threejs/threejs-original.svg" width="24" height="24" alt="Three.js" />
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="24" height="24" alt="Tailwind CSS" />
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="24" height="24" alt="Node.js" />
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="24" height="24" alt="PostgreSQL" />
-      </p>
-      <a href="https://github.com/NemoCode-3011/Rekonekt-Frontend">Frontend</a> · 
-      <a href="https://github.com/NemoCode-3011/Rekonekt-Backend">Backend</a>
-      <a href="https://reko-tan.vercel.app/">Live Demo</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/NemoCode-3011/BlackVault-v1">BlackVault</a></h3>
-      <p>A security-themed alternate reality game (ARG) web experience with staged progression, mini-games, sound design, and auth.</p>
-      <p>
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="24" height="24" alt="React" />
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="24" height="24" alt="TypeScript" />
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="24" height="24" alt="Tailwind CSS" />
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" width="24" height="24" alt="Supabase" />
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg" width="24" height="24" alt="Vite" />
-      </p>
-      <a href="https://github.com/NemoCode-3011/BlackVault-v1">Repository</a> · 
-      <a href="https://black-vault-arg.vercel.app/">Play / Live Demo</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/NemoCode-3011/thedystopianarchitect">The Dystopian Architect</a></h3>
-      <p>A custom full-stack publishing platform and personal corner of the internet built for clean, distraction-free reading.</p>
-      <p>
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="24" height="24" alt="React" />
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="24" height="24" alt="TypeScript" />
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="24" height="24" alt="Node.js" />
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="24" height="24" alt="PostgreSQL" />
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" width="24" height="24" alt="Redis" />
-      </p>
-      <a href="https://github.com/NemoCode-3011/thedystopianarchitect">Frontend</a> · 
-      <a href="https://github.com/NemoCode-3011/TDA-BACKEND">Backend</a>
-      <a href="https://thedystopianarchitect.vercel.app/">Live Demo</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/NemoCode-3011/arcadia-homes">Arcadia Homes</a></h3>
-      <p>A sleek property discovery interface paired with a role-based admin dashboard.</p>
-      <p>
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="24" height="24" alt="React" />
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="24" height="24" alt="TypeScript" />
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="24" height="24" alt="Tailwind CSS" />
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg" width="24" height="24" alt="Vite" />
-      </p>
-      <a href="https://github.com/NemoCode-3011/arcadia-homes">Repository</a> · 
-      <a href="https://arcadia-homes-wvni.vercel.app/">Live Demo</a>
-    </td>
-  </tr>
-</table>
+### REKÒ: a digital museum of Nigerian history
 
-<br/>
+[Live site](https://reko-tan.vercel.app/) · [Frontend](https://github.com/NemoCode-3011/Rekonekt-Frontend) · [Backend](https://github.com/NemoCode-3011/Rekonekt-Backend)
 
-## 🛠️ Loadout (Tech Stack)
+Visitors explore exhibitions, stories, people, places, events and artifacts, and follow the connections between them. The team behind it manages everything through an admin area built into the app. The first exhibition covers the Benin Empire.
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h4>Graphics & Interface</h4>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="32" height="32" alt="React" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="32" height="32" alt="TypeScript" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/threejs/threejs-original.svg" width="32" height="32" alt="Three.js" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="32" height="32" alt="Tailwind CSS" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg" width="32" height="32" alt="Vite" />
-    </td>
-    <td width="33%" valign="top">
-      <h4>Backend & Systems</h4>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="32" height="32" alt="Node.js" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" width="32" height="32" alt="Express" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" width="32" height="32" alt="Go" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="32" height="32" alt="PostgreSQL" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" width="32" height="32" alt="Redis" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="32" height="32" alt="Docker" />
-    </td>
-    <td width="33%" valign="top">
-      <h4>Cloud & Tools</h4>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" width="32" height="32" alt="Supabase" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cloudflare/cloudflare-original.svg" width="32" height="32" alt="Cloudflare" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" width="32" height="32" alt="Vercel" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="32" height="32" alt="Git" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="32" height="32" alt="GitHub" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="32" height="32" alt="Linux" />
-    </td>
-  </tr>
-</table>
+- **Connected content model:** a PostgreSQL schema that links people, places, events, artifacts and their sources, queried with plain SQL.
+- **Accounts and security:** server sessions in HttpOnly cookies, email verification codes, Google sign-in, role-based admin access and Redis-backed rate limits.
+- **Media:** uploads to Cloudflare R2, with files cleaned up when they're no longer used.
+- **Narration:** exhibition sections read aloud with ElevenLabs. The audio is stored in R2 and reused until the text changes.
+- **3D:** an annotated object viewer and a museum hall scene built with React Three Fiber.
+- **Tests and CI:** Vitest and Testing Library on the frontend, Node's test runner on the backend, and GitHub Actions on both.
 
-<br/>
+React 19 · TypeScript · Vite · Tailwind CSS · React Three Fiber · Node.js · Express 5 · PostgreSQL · Redis · Zod
 
-<p align="center">
-  <em>Building interactive worlds & web systems · Studying humans, shipping code.</em>
-</p>
+### Go Big or Go Home: a gaming e-commerce store
+
+**In development** · [Repository](https://github.com/NemoCode-3011/go-big-or-go-home)
+
+A store for games, consoles and gear, priced in naira, US dollars and pounds.
+
+- **Built so far:** product catalogue, full-text and fuzzy search, spec filters, a server-checked cart, accounts with email verification and CSRF protection, Paystack checkout with signed webhooks, stock reservations and payment reconciliation (tested in Paystack's test mode), order history, and staff roles with invites and an audit log.
+- **Not built yet:** product and order management for staff, returns and disputes, image uploads and deployment.
+
+React · TypeScript · TanStack Query · Zustand · Express · PostgreSQL · Redis · Docker Compose
+
+---
+
+## What I work with
+
+- **Frontend:** TypeScript, React, Vite, Tailwind CSS, React Three Fiber
+- **Backend:** Node.js, Express, PostgreSQL, Redis, Zod
+- **Tooling and hosting:** Docker Compose, Cloudflare R2, Vercel, GitHub Actions
+
+## What's next
+
+I'm planning a set of developer tools, starting with Code Inspector, which will check a codebase for problems with code quality, security, dependencies, exposed secrets and maintainability. It's at the planning stage, not built yet.
