@@ -6,7 +6,7 @@ Full-Stack Developer · Nigeria
 
 I design and build web applications end to end: the interface people use, the API behind it and the database underneath. I studied Sociology before I started writing code, and it still shapes how I work. I start with the people using a product and how they move through it, then design the data and the code around that.
 
-Lately I'm most interested in developer tooling: software that helps developers understand and improve the code they already have.
+I build with AI as a core part of my workflow. I use it to explore approaches, review code, learn new tools and move faster on the routine work, while the decisions stay mine: the architecture, the data model, what gets built and what gets cut. That's also where I'm heading: AI-powered developer tools that help people understand and improve the code they already have.
 
 ---
 
@@ -48,4 +48,4 @@ React · TypeScript · TanStack Query · Zustand · Express · PostgreSQL · Red
 
 ## What's next
 
-I'm planning a set of developer tools, starting with Code Inspector, which will check a codebase for problems with code quality, security, dependencies, exposed secrets and maintainability. It's at the planning stage, not built yet.
+I'm planning a set of AI-assisted developer tools, starting with Code Inspector, which will check a codebase for problems with code quality, security, dependencies, exposed secrets and maintainability. It's at the planning stage, not built yet.
