@@ -1,3 +1,4 @@
+
 # Temilade Adeniyi
 
 Full-Stack Developer · Nigeria
@@ -29,14 +30,17 @@ React 19 · TypeScript · Vite · Tailwind CSS · React Three Fiber · Node.js �
 
 ### Go Big or Go Home: a gaming e-commerce store
 
-**In development** · [Repository](https://github.com/NemoCode-3011/go-big-or-go-home)
+[Live demo](https://gobigorgohome-eight.vercel.app) · [Repository](https://github.com/NemoCode-3011/go-big-or-go-home)
 
-A store for games, consoles and gear, priced in naira, US dollars and pounds.
+A store for games, consoles and gear, priced in naira, US dollars and pounds. Deployed as a portfolio demo, with payments in Paystack test mode.
 
-- **Built so far:** product catalogue, full-text and fuzzy search, spec filters, a server-checked cart, accounts with email verification and CSRF protection, Paystack checkout with signed webhooks, stock reservations and payment reconciliation (tested in Paystack's test mode), order history, and staff roles with invites and an audit log.
-- **Not built yet:** product and order management for staff, returns and disputes, image uploads and deployment.
+- **Shopping:** catalogue with spec filters, full-text and fuzzy search, a server-checked cart synced across devices, wishlist and verified-buyer reviews.
+- **Payments:** Paystack checkout with signed webhooks, 30-minute stock reservations and payment reconciliation.
+- **AI setup builder:** shoppers describe what they want and Google Gemini fills in a compatible console or PC build.
+- **Staff tools:** owner, manager and support roles, team invites, an audit log, order and product management, returns, refunds and review moderation.
+- **Tests and CI:** 80+ tests, with GitHub Actions running migrations on a fresh database and the full test suite on every push.
 
-React · TypeScript · TanStack Query · Zustand · Express · PostgreSQL · Redis · Docker Compose
+React 19 · TypeScript · TanStack Query · Zustand · Express 5 · PostgreSQL · Redis · Gemini · Docker Compose
 
 ---
 
@@ -45,7 +49,9 @@ React · TypeScript · TanStack Query · Zustand · Express · PostgreSQL · Red
 - **Frontend:** TypeScript, React, Vite, Tailwind CSS, React Three Fiber
 - **Backend:** Node.js, Express, PostgreSQL, Redis, Zod
 - **Tooling and hosting:** Docker Compose, Cloudflare R2, Vercel, GitHub Actions
+- **AI in products:** Google Gemini API, ElevenLabs API
 
 ## What's next
 
 I'm planning a set of AI-assisted developer tools, starting with Code Inspector, which will check a codebase for problems with code quality, security, dependencies, exposed secrets and maintainability. It's at the planning stage, not built yet.
+
