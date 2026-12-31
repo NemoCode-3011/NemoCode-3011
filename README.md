@@ -1,6 +1,6 @@
 # Temilade Adeniyi
 
-Product-Minded Full-Stack Engineer · Nigeria
+Full-Stack Engineer · Nigeria
 
 [Portfolio](https://adeniyitemilade-nine.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/temilade-adeniyi-vivian)
 
@@ -12,7 +12,13 @@ I studied Sociology before I started writing code, and it still shapes how I wor
 - **Data modelling:** I map the people, roles and relationships first, then design the tables around them.
 - **Scope:** I decide what the first version needs and what to cut, so what's left can be tested and shipped properly.
 
-I use AI to explore approaches, review code and move faster on routine work. The architecture, the data model and the trade-offs stay my decisions.
+## How I work with AI
+
+Claude, ChatGPT and Gemini are part of my daily engineering and delivery workflow. They help me get to a tested release faster. They don't decide what gets built or how.
+
+- **Where I use them:** rapid prototyping, finding edge cases, generating tests and a second pass on code review.
+- **What I own:** system architecture, SQL data modelling, security boundaries and scope.
+- **How I verify:** AI output is treated like any other code. I review it, and it has to pass the same tests and CI checks before it ships.
 
 ---
 
@@ -59,4 +65,5 @@ React 19 · TypeScript · TanStack Query · Zustand · Express 5 · PostgreSQL �
 - **Backend:** Node.js, Express, PostgreSQL, Redis, Zod
 - **Tooling and hosting:** Docker Compose, Cloudflare R2, Vercel
 - **Testing and CI:** Vitest, Testing Library, Node's test runner, GitHub Actions
-- **AI in products:** Google Gemini API, ElevenLabs API
+- **In-product AI:** Google Gemini API, ElevenLabs API
+- **AI engineering workflow:** Claude, ChatGPT and Gemini for prototyping, testing and code review
