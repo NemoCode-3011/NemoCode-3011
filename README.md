@@ -1,6 +1,6 @@
 # Temilade Adeniyi
 
-Product-Minded Full-Stack Developer · Nigeria
+Product-Minded Full-Stack Engineer · Nigeria
 
 [Portfolio](https://adeniyitemilade-nine.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/temilade-adeniyi-vivian)
 
